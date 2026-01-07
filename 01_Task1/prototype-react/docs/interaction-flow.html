@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Interaction Flow</title>
+    <style>body{font-family:Inter,Arial,Helvetica,sans-serif;background:#07101a;color:#e6eef6;padding:24px}h1{color:#00e6ff}img{max-width:100%;height:auto;border:1px solid rgba(255,255,255,0.03);border-radius:6px}pre{background:rgba(255,255,255,0.02);padding:12px;border-radius:6px;overflow:auto}</style>
+  </head>
+  <body>
+    <h1>交互图 — Interaction Flow</h1>
+    <p>下图为系统主交互流，已渲染为 SVG。</p>
+    <img src="interaction-flow.svg" alt="interaction flow">
+
+    <h2>说明</h2>
+    <p>流程覆盖从仪表盘到项目与任务的主要跳转。交互点包括新建/分配/更新；AI 评估在进度更新后触发并发送通知给负责人/成员。</p>
+
+    <h2>Mermaid 源</h2>
+    <pre>
+flowchart TD
+  A[仪表盘] --&gt; B[项目列表]
+  B --&gt; C[项目详情]
+  C --&gt; D[任务详情]
+  C --&gt; E[看板视图]
+  C --&gt; F[甘特视图]
+  A --&gt; G[报表]
+  A --&gt; H[设置]
+
+  subgraph Actions
+    I[新建项目]
+    J[分配任务]
+    K[更新进度]
+    L[触发 AI 预警]
+    M[发送通知]
+  end
+
+  B --&gt; I
+  C --&gt; J
+  D --&gt; K
+  K --&gt; L
+  L --&gt; M
+  M --&gt; C
+
+  style A fill:#081226,stroke:#00e6ff,color:#cfefff
+  style B fill:#081226,stroke:#7c4dff
+  style C fill:#081226,stroke:#00e6ff
+    </pre>
+  </body>
+</html>
