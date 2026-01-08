@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>待办事项应用</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>待办事项</h1>
+        </header>
+        
+        <main>
+            <form id="todo-form" class="todo-form">
+                <input 
+                    type="text" 
+                    id="todo-input" 
+                    class="todo-input" 
+                    placeholder="输入新的待办事项..."
+                    required
+                >
+                <button type="submit" class="btn btn-add">添加</button>
+            </form>
+            
+            <div class="filter-section">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="active">未完成</button>
+                <button class="filter-btn" data-filter="completed">已完成</button>
+            </div>
+            
+            <ol id="todo-list" class="todo-list"></ol>
+            
+            <div class="actions-section">
+                <button id="clear-completed" class="btn btn-clear">清除已完成</button>
+                <button id="clear-all" class="btn btn-clear">清除全部</button>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
