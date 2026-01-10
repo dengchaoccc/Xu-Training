@@ -113,6 +113,6 @@ python -m SimpleHTTPServer 8000
 
 ---
 
-**开发时间**: 2024  
+**开发时间**: 2024-01-09 
 **开发语言**: HTML, CSS, JavaScript  
 **项目类型**: 前端原型 Demo

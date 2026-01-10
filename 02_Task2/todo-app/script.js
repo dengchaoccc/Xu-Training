@@ -181,5 +181,10 @@ function loadTodos() {
     }
 }
 
-// 页面加载时初始化
-init();
+// 页面加载完成后再初始化
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+} else {
+    // DOM已经加载完成，直接执行
+    init();
+}
