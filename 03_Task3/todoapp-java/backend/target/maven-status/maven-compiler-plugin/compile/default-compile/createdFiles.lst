@@ -1,0 +1,3 @@
+com/example/todoapp/entity/Todo.class
+com/example/todoapp/repository/TodoRepository.class
+com/example/todoapp/TodoApplication.class
