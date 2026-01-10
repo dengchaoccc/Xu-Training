@@ -14,11 +14,14 @@ import java.util.Optional;
 
 @RestController
 @RequestMapping("/api/v1/todos")
-@RequiredArgsConstructor
 @CrossOrigin(origins = "*")
 public class TodoController {
 
     private final TodoService todoService;
+
+    public TodoController(TodoService todoService) {
+        this.todoService = todoService;
+    }
 
     @GetMapping
     public ResponseEntity<Map<String, Object>> getAllTodos(

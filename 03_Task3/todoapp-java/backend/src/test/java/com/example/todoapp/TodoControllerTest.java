@@ -67,7 +67,7 @@ public class TodoControllerTest {
         todo.setTitle("Updated Todo");
         todo.setCompleted(true);
 
-        when(todoService.updateTodo(1L, todo)).thenReturn(Optional.of(todo));
+        when(todoService.updateTodo(any(Long.class), any(Todo.class))).thenReturn(Optional.of(todo));
 
         mockMvc.perform(put("/api/v1/todos/1")
                 .contentType(MediaType.APPLICATION_JSON)
