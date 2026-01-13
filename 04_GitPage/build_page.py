@@ -107,7 +107,9 @@ def main():
 </html>
 """
 
+
     # 写入文件,用with方法可以代替try-catch-finally
+
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(html_content.strip())
     print("index.html generated successfully!")
